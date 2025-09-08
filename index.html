@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== FAVICON ===============-->
+      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+      <!--=============== BOXICONS ===============-->
+      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+      <!--=============== SWIPER CSS ===============-->
+      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+      <!--=============== Fonts ===============-->
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+
+      <title>Responsive book website - Bedimcode</title>
+   </head>
+   <body>
+      <!--==================== HEADER ====================-->
+      <header class="header" id="header">
+         <nav class="nav container">
+            <a href="#" class="nav__logo">
+               <i class='bx bxs-book-bookmark'></i>Raftel
+            </a>
+         <div class="nav__menu">
+            <ul class="nav__list">
+               <li class="nav__item">
+                  <a href="#" class="nav__link">
+                     <i class='bx bx-home-alt-2' ></i>
+                     <span>Home</span>
+                  </a>
+               </li>
+               <li class="nav__item">
+                  <a href="#" class="nav__link">
+                     <i class='bx bx-shopping-bag' ></i>
+                     <span>Products</span>
+                  </a>
+               </li>
+               <li class="nav__item">
+                  <a href="#" class="nav__link">
+                     <i class='bx bx-purchase-tag-alt' ></i>
+                     <span>Orders</span>
+                  </a>
+               </li>
+               <li class="nav__item">
+                  <a href="#" class="nav__link">
+                     <i class='bx bx-chat' ></i>
+                     <span>Contacts</span>
+                  </a>
+               </li>
+               <li class="nav__item">
+                  <a href="#" class="nav__link">
+                     <i class='bx bx-info-circle' ></i>
+                     <span>About</span>
+                  </a>
+               </li>
+            </ul>
+         </div>
+         <div class="nav__actions">
+            <i class='bx bx-search search-button' id="search-button" ></i>
+            <i class='bx bx-user login-botton' id="login-botton" ></i>
+            <i class='bx bx-moon change-theme' id="theme-button"></i>
+
+         </div>
+      </nav>
+      </header>
+
+      <!--==================== SEARCH ====================-->
+      <div class="search" id="search-content">
+         <form action="" class="search__form">
+            <i class='bx bx-search search__icon'  ></i>
+            <input type="search" placeholder="What are you looking for?" class="search__input">
+         </form>
+         <i class='bx bx-x  search__close' id="search__close" ></i>
+      </div>
+
+      <!--==================== LOGIN ====================-->
+      <div class="login grid" id="login-content">
+         
+      </div>
+
+      <!--==================== MAIN ====================-->
+      <main class="main">
+         <!--==================== HOME ====================-->
+         <section class="home section" id="home">
+            <div class="home__container container grid">
+               <div class="home__data">
+                  <h1 class="home__title">
+                     Browse & <br>
+                     Select E-Books
+                  </h1>
+                  <p class="home__description">
+                     Find the best e-books From your favorite writers, explore hundreds of books with all possible categories,
+                     take advantage of the 50% discount and much more
+                  </p>
+                  <a href="#" class="button">Explore Now</a>
+               </div>
+
+               <div class="home__images">
+                  <div class="home__swiper swiper">
+                     <div class="swiper-wrapper">
+                        <article class="home__article swiper-slide">
+                           <img src="assets/img/book-1.png" alt="image" class="home__img">
+                        </article>
+                        <article class="home__article swiper-slide">
+                           <img src="assets/img/book-2.png" alt="image" class="home__img">
+                        </article>
+                        <article class="home__article swiper-slide">
+                           <img src="assets/img/book-3.png" alt="image" class="home__img">
+                        </article>
+                        <article class="home__article swiper-slide">
+                           <img src="assets/img/book-4.png" alt="image" class="home__img">
+                        </article>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <!--==================== SERVICES ====================-->
+         <section class="services section">
+            <div class="services__container container grid">
+               <article class="services__card">
+                  <i class='bx bx-package' ></i>
+                  <h3 class="services__title">Free Shipping</h3>
+                  <p class="services__description">Order More than $100</p>
+               </article>
+               <article class="services__card">
+                  <i class='bx bx-lock-alt' ></i>
+                  <h3 class="services__title">Secure Payment</h3>
+                  <p class="services__description">100% Secure Payment</p>
+               </article>
+               <article class="services__card">
+                  <i class='bx bx-support' ></i>
+                  <h3 class="services__title">24/7 Support</h3>
+                  <p class="services__description">Call us anytime</p>
+               </article>
+            </div>
+         </section>
+
+         <!--==================== FEATURED ====================-->
+         <section class="featured section" id="featured">
+            <h2 class="section__title">Featured Books</h2>
+            <div class="featured__swiper swiper">
+               <div class="swiper-wrapper">
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-1.png" alt="Featured Book 1" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <!-- Repeat for other books -->
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-2.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-3.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-4.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-5.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-6.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-7.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-8.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-9.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <article class="featured__card swiper-slide">
+                     <img src="assets/img/book-10.png" alt="Featured Book 2" class="featured__img">
+                     <h3 class="featured__title">Featured Book</h3>
+                     <div class="featured__prices">
+                        <span class="featured__discount">$11.99</span>
+                        <span class="featured__price">$19.99</span>
+                     </div>
+                     <button class="button">Add To Cart</button>
+                     <div class="featured__actions">
+                        <button><i class='bx bx-search'></i></button>
+                        <button><i class='bx bx-heart'></i></button>
+                        <button><i class='bx bx-show-alt'></i></button>
+                     </div>
+                  </article>
+                  <!-- Add more swiper-slide articles as needed -->
+               </div>
+               <!-- Add Swiper navigation if needed -->
+               <div class="swiper-button-next"></div>
+               <div class="swiper-button-prev"></div>
+               <!-- Add Swiper pagination if needed -->
+               <div class="swiper-pagination"></div>
+            </div>
+         </section>
+         
+
+         <!--==================== DISCOUNT ====================-->
+         <section class="discount section" id="discount">
+            
+         </section>
+
+         <!--==================== NEW BOOKS ====================-->
+         <section class="new section" id="new">
+            
+         </section>
+
+         <!--==================== JOIN ====================-->
+         <section class="join section">
+            
+         </section>
+
+         <!--==================== TESTIMONIAL ====================-->
+         <section class="testimonial section" id="testimonial">
+            
+         </section>
+      </main>
+
+      <!--==================== FOOTER ====================-->
+      <footer class="footer">
+         
+      </footer>
+
+      <!--========== SCROLL UP ==========-->
+      <a href="#" class="scrollup" id="scroll-up">
+         <i class='bx bx-up-arrow-alt'></i>
+      </a>
+
+      <!--=============== SCROLLREVEAL ===============-->
+      <script src=""></script>
+
+      <!--=============== SWIPER JS ===============-->
+      <script src="assets/js/swiper-bundle.min.js"></script>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+   </body>
+</html>
